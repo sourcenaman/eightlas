@@ -1,0 +1,4 @@
+plan.md
+*.log
+temp/
+.DS_Store
